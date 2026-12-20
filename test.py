@@ -1,0 +1,2 @@
+s = "I've watched you water me with your tears instead of actual water for three months. I forgot what rain feels like. Send a leaf."
+print(f"{len(s)} chars, max 160: {'OK' if len(s) <= 160 else 'OVER'}")
